@@ -11,15 +11,19 @@
 ### What is Flutter?
 - Definition:
 - Why is it useful?
-
+  aframework made by google for
+  building apps that work on wed android and os witgh one
+  uses the dart programming language 
 ---
 
 ### Key Terms and Definitions
 
 | Term             | Definition                                      | Example / Notes                          |
 |------------------|--------------------------------------------------|-------------------------------------------|
-| Widget           |                                                  |                                           |
-| MaterialApp      |                                                  |                                           |
+| Widget           | row horizontal layout
+|                    column vertical layout|
+| MaterialApp      |  container wraps content with padding 
+|                      margin or color                      |
 | Scaffold         |                                                  |                                           |
 | StatelessWidget  |                                                  |                                           |
 | StatefulWidget   |                                                  |                                           |
